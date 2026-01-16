@@ -1,0 +1,32 @@
+# Ignore log files
+logs
+*.log
+
+# Ignore node modules
+node_modules
+
+# Ignore Mac files
+.DS_Store
+
+# Ignore local config files
+config/*.local.*
+
+# Ignore test coverage files
+coverage
+
+# Ignore build and dist directories
+build
+dist
+
+# Ignore IDE files
+*.iml
+.idea
+.vscode
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Ignore npm debug logs
+npm-debug.log*
